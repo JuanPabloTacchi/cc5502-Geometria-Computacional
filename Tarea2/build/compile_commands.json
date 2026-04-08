@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/src",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/convexHull.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\convexHull.dir\\convexhull.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\src\\convexhull.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/src/convexhull.cpp",
+  "output": "src/CMakeFiles/convexHull.dir/convexhull.cpp.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/extern/googletest/googlemock",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp -g -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\extern\\googletest\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/extern/googletest/googlemock/src/gmock-all.cc",
+  "output": "extern/googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/extern/googletest/googlemock",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp -g -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\extern\\googletest\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/extern/googletest/googlemock/src/gmock_main.cc",
+  "output": "extern/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/extern/googletest/googletest",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp -g -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\extern\\googletest\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/extern/googletest/googletest/src/gtest-all.cc",
+  "output": "extern/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/extern/googletest/googletest",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp -g -std=c++23 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\extern\\googletest\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/extern/googletest/googletest/src/gtest_main.cc",
+  "output": "extern/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/testPunto.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\testPunto.dir\\testPunto.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\test\\testPunto.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/test/testPunto.cpp",
+  "output": "test/CMakeFiles/testPunto.dir/testPunto.cpp.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/testVector.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\testVector.dir\\testVector.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\test\\testVector.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/test/testVector.cpp",
+  "output": "test/CMakeFiles/testVector.dir/testVector.cpp.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/testPoligono.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\testPoligono.dir\\testPoligono.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\test\\testPoligono.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/test/testPoligono.cpp",
+  "output": "test/CMakeFiles/testPoligono.dir/testPoligono.cpp.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/testConvexHull.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\testConvexHull.dir\\testConvexHull.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\test\\testConvexHull.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/test/testConvexHull.cpp",
+  "output": "test/CMakeFiles/testConvexHull.dir/testConvexHull.cpp.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/testing.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\testing.dir\\testing.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\test\\testing.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/test/testing.cpp",
+  "output": "test/CMakeFiles/testing.dir/testing.cpp.obj"
+},
+{
+  "directory": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/array.dir/includes_CXX.rsp -g -std=gnu++23 -o CMakeFiles\\array.dir\\testArrayGen.cpp.obj -c C:\\Users\\jptac\\OneDrive\\Escritorio\\universidad\\Geometria\\Tarea1\\test\\testArrayGen.cpp",
+  "file": "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/test/testArrayGen.cpp",
+  "output": "test/CMakeFiles/array.dir/testArrayGen.cpp.obj"
+}
+]

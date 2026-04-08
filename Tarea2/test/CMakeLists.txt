@@ -1,0 +1,84 @@
+#Testing
+#enable_testing()
+
+
+add_executable(
+        testPunto
+        testPunto.cpp
+)
+target_include_directories(
+        testPunto
+        PUBLIC 
+        ../include)
+target_link_libraries(
+        testPunto
+        gtest_main
+)
+add_executable(
+        testVector
+        testVector.cpp
+)
+
+target_include_directories(
+        testVector
+        PUBLIC 
+        ../include)
+target_link_libraries(
+        testVector
+        gtest_main
+)
+add_executable(
+        testPoligono
+        testPoligono.cpp
+)
+target_include_directories(
+        testPoligono
+        PUBLIC 
+        ../include)
+target_link_libraries(
+        testPoligono
+        gtest_main
+)
+
+add_executable(
+        testConvexHull
+        testConvexHull.cpp
+)
+target_link_libraries(
+        testConvexHull
+        gtest_main
+        convexHull
+)
+target_include_directories(
+        testConvexHull
+        PUBLIC 
+        ../include)
+
+add_executable(
+        testing
+        testing.cpp
+)
+target_link_libraries(
+        testing
+        convexHull
+)
+target_include_directories(
+        testing
+        PUBLIC 
+        ../include)
+
+add_executable(
+        array
+        testArrayGen.cpp
+)
+target_link_libraries(
+        array
+        convexHull
+)
+target_include_directories(
+        array
+        PUBLIC 
+        ../include)
+
+include(GoogleTest)
+gtest_discover_tests(testConvexHull)

@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test/testConvexHull[1]_tests.cmake")
+  include("C:/Users/jptac/OneDrive/Escritorio/universidad/Geometria/Tarea1/build/test/testConvexHull[1]_tests.cmake")
+else()
+  add_test(testConvexHull_NOT_BUILT testConvexHull_NOT_BUILT)
+endif()

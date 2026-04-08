@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libconvexHull.a CMakeFiles/convexHull.dir/convexhull.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libconvexHull.a
